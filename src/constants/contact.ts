@@ -4,7 +4,7 @@ import type { ContactInfo } from "@/types/contact";
 export const CONTACT: ContactInfo = {
   email: "kaushal.bommena@gmail.com",
   phone: "+1 (555) 000-0000",
-  githubUrl: "https://github.com/your-username",
+  githubUrl: "https://github.com/kaushalb?tab=repositories",
   socials: [
     { id: "facebook", label: "Facebook", href: "https://facebook.com/your-profile" },
     { id: "linkedin", label: "LinkedIn", href: "https://linkedin.com/in/your-profile" },
