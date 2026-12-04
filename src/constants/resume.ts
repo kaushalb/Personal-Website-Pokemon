@@ -10,17 +10,17 @@ export const RESUME: ResumeContent = {
     {
       role: "Senior Technical Consultant",
       organization: "Credera",
-      dates: "Start – Present",
+      dates: "[TODO: add start date] – Present",
       highlights: [
-        "Placeholder: a key project or responsibility.",
-        "Placeholder: a measurable result you delivered.",
+        "[TODO: add key project or responsibility]",
+        "[TODO: add metric]",
       ],
     },
   ],
-  skills: ["TypeScript", "React", "Next.js", "Placeholder skill"],
+  skills: ["[TODO: add skills]"],
   education: [
     {
-      degree: "M.S. Computer Science",
+      degree: "[TODO: add degree] Computer Science",
       school: "Georgia Institute of Technology",
       dates: "In progress",
     },
