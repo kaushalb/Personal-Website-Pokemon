@@ -6,7 +6,7 @@ import { ResumeSection } from "@/features/resume";
 export const metadata: Metadata = { title: "Resume" };
 
 export default function ResumePage() {
-  const { pdfSrc, experience, skills, education } = RESUME;
+  const { pdfSrc, experience, skills, education, certifications } = RESUME;
 
   return (
     <PageShell title="Resume">
@@ -20,17 +20,26 @@ export default function ResumePage() {
 
       <div className="grid gap-8 md:grid-cols-[1fr_18rem] md:items-start">
         <ResumeSection title="Trainer History">
-          <ol className="space-y-5">
-            {experience.map(({ role, organization, dates, highlights }) => (
-              <li key={`${organization}-${role}`}>
+          <ol className="space-y-6">
+            {experience.map(({ organization, title, dates, positions }) => (
+              <li key={`${organization}-${dates}`}>
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4">
-                  <h3 className="font-bold">{role}</h3>
+                  <h3 className="font-bold">{organization}</h3>
                   <span className="text-xs font-bold">{dates}</span>
                 </div>
-                <p className="text-sm opacity-80">{organization}</p>
-                <ul className="mt-2 space-y-1 text-sm">
-                  {highlights.map((highlight) => (
-                    <li key={highlight}>▶ {highlight}</li>
+                {title && <p className="text-sm opacity-80">{title}</p>}
+                <ul className="mt-3 space-y-4">
+                  {positions.map(({ role, client, highlights }) => (
+                    <li key={`${client}-${role}`} className="border-l-4 border-poke-ink pl-3">
+                      <h4 className="text-sm font-bold">
+                        {client ? `${client} – ${role}` : role}
+                      </h4>
+                      <ul className="mt-1 space-y-1 text-sm">
+                        {highlights.map((highlight) => (
+                          <li key={highlight}>▶ {highlight}</li>
+                        ))}
+                      </ul>
+                    </li>
                   ))}
                 </ul>
               </li>
@@ -40,13 +49,20 @@ export default function ResumePage() {
 
         <div className="grid gap-8">
           <ResumeSection title="Moveset">
-            <ul className="grid grid-cols-2 gap-2 text-sm">
-              {skills.map((skill) => (
-                <li key={skill} className="border-2 border-poke-ink bg-poke-yellow/40 px-2 py-1">
-                  {skill}
-                </li>
+            <div className="space-y-4">
+              {skills.map(({ category, items }) => (
+                <div key={category}>
+                  <h3 className="mb-2 text-sm font-bold">{category}</h3>
+                  <ul className="flex flex-wrap gap-1.5 text-xs">
+                    {items.map((item) => (
+                      <li key={item} className="border-2 border-poke-ink bg-poke-yellow/40 px-1.5 py-0.5">
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </div>
           </ResumeSection>
 
           <ResumeSection title="Training School">
@@ -56,6 +72,17 @@ export default function ResumePage() {
                   <h3 className="font-bold">{degree}</h3>
                   <p className="opacity-80">{school}</p>
                   <p className="text-xs font-bold">{dates}</p>
+                </li>
+              ))}
+            </ul>
+          </ResumeSection>
+
+          <ResumeSection title="Badges">
+            <ul className="space-y-3 text-sm">
+              {certifications.map(({ name, date }) => (
+                <li key={name}>
+                  <h3 className="font-bold">{name}</h3>
+                  <p className="text-xs font-bold">{date}</p>
                 </li>
               ))}
             </ul>
