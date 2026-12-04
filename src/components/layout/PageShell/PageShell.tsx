@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-export interface PageShellProps {
+interface PageShellProps {
   title: string;
   description?: string;
   children?: ReactNode;

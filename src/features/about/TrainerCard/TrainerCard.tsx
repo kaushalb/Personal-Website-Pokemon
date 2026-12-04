@@ -1,6 +1,6 @@
 import { cn } from "@/lib/cn";
 
-export interface TrainerCardProps {
+interface TrainerCardProps {
   name: string;
   photoSrc: string | null;
   className?: string;

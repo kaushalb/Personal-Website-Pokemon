@@ -6,7 +6,7 @@ import {
 } from "@/constants/pokeballSprite";
 import { cn } from "@/lib/cn";
 
-export interface PokeballProps {
+interface PokeballProps {
   /** When true, the halves split apart. */
   isOpen?: boolean;
   /** Controls size, e.g. "w-40". Defaults to "w-full" (fills its container) when omitted. */

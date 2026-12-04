@@ -1,6 +1,6 @@
 import { cn } from "@/lib/cn";
 
-export interface PokedexEntryProps {
+interface PokedexEntryProps {
   name: string;
   dexNumber: string;
   typeLabel: string;

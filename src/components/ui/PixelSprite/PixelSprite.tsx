@@ -1,7 +1,7 @@
 import { gridToRects } from "@/lib/pixelArt";
 import type { PixelGrid, PixelPalette } from "@/types/pixelArt";
 
-export interface PixelSpriteProps {
+interface PixelSpriteProps {
   grid: PixelGrid;
   palette: PixelPalette;
   className?: string;
