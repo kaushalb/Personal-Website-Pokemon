@@ -93,7 +93,7 @@ export const RESUME: ResumeContent = {
   ],
   education: [
     {
-      degree: "[TODO: add degree] Computer Science",
+      degree: "Master of Science in Computer Science",
       school: "Georgia Institute of Technology",
       dates: "In progress",
     },
