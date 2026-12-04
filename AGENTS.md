@@ -16,6 +16,7 @@
 - **Lint (single file):** `npx eslint --fix <path/to/file>`
 - **Lint (whole project):** `npm run lint`
 - **Full build check:** `npm run build` (run before finishing major layout or routing changes)
+- **Spotify refresh token (one-time setup):** `npm run spotify:auth` — needs `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` in `.env.local`, and `http://127.0.0.1:8888/callback` registered as a redirect URI in the Spotify app. Prints the `SPOTIFY_REFRESH_TOKEN` line to add to `.env.local`. Interactive (browser login), so the user runs it, not an agent.
 
 ## Architecture & Content
 - `src/app/` — Route pages and layouts.

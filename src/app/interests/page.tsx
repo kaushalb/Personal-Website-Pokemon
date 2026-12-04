@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PageShell } from "@/components/layout/PageShell";
 import { INTERESTS } from "@/constants/interests";
-import { InterestCard } from "@/features/interests";
+import { InterestCard, MusicInterest } from "@/features/interests";
 
 export const metadata: Metadata = { title: "Interests" };
 
@@ -13,7 +13,7 @@ export default function InterestsPage() {
         <ul className="grid w-full grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-4 md:gap-x-8">
           {INTERESTS.map(({ id, title }) => (
             <li key={id}>
-              <InterestCard title={title} />
+              {id === "music" ? <MusicInterest title={title} /> : <InterestCard title={title} />}
             </li>
           ))}
         </ul>
