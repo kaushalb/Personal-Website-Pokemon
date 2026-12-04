@@ -19,7 +19,7 @@ export function TrainerCard({ name, photoSrc, className }: TrainerCardProps) {
       <div className="flex aspect-square w-full items-center justify-center border-4 border-poke-ink bg-poke-white">
         {photoSrc ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={photoSrc} alt={name} className="h-full w-full object-cover [image-rendering:pixelated]" />
+          <img src={photoSrc} alt={`Photo of ${name}`} className="h-full w-full object-cover" />
         ) : (
           <span aria-hidden="true" className="text-6xl font-bold text-poke-ink/30">
             ?

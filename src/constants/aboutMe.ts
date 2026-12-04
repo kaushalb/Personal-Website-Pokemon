@@ -3,7 +3,7 @@ import type { AboutMeContent } from "@/types/aboutMe";
 /** All About Me copy lives here. Replace the placeholders with real content. */
 export const ABOUT_ME: AboutMeContent = {
   name: "Kaushal Bommena",
-  photoSrc: null,
+  photoSrc: "/headshot.avif",
   dexNumber: "No. 004",
   typeLabel: "Developer",
   bio: [

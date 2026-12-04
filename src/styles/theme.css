@@ -7,4 +7,11 @@
   --color-poke-blue-dark: #1d2a7a;
   --color-poke-ink: #1b1b1f;
   --color-poke-white: #ffffff;
+
+  /* Hard 2px ink outline plus a 4px drop shadow, matching the menu-box shadows. Use as text-shadow-pixel. */
+  --text-shadow-pixel:
+    -2px -2px 0 var(--color-poke-ink), 0 -2px 0 var(--color-poke-ink), 2px -2px 0 var(--color-poke-ink),
+    -2px 0 0 var(--color-poke-ink), 2px 0 0 var(--color-poke-ink),
+    -2px 2px 0 var(--color-poke-ink), 0 2px 0 var(--color-poke-ink), 2px 2px 0 var(--color-poke-ink),
+    4px 4px 0 var(--color-poke-ink);
 }
